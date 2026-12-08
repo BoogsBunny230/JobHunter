@@ -1,0 +1,48 @@
+# Bases de datos locales (contienen vacantes y perfiles personales)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# CVs generados y documentos PDF
+backend/generated_cvs/
+*.pdf
+
+# Cookies de sesión, credenciales y secretos
+backend/cookies/*.csv
+backend/cookies/*.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Entornos virtuales, cachés y logs de Python / SeleniumBase
+venv/
+.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+downloaded_files/
+backend/downloaded_files/
+latest_logs/
+archived_logs/
+*.log
+*.lock
+*.tmp
+
+# Frontend y dependencias de Node
+node_modules/
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+.output/
+.vercel/
+.netlify/
+.wrangler/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db

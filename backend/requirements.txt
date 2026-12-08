@@ -1,0 +1,7 @@
+requests
+selenium
+seleniumbase
+fastapi
+uvicorn[standard]
+websockets
+Jinja2
